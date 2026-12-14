@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://vault.pandauth.com/vss/db6c153bfba37720"))()
+loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/faaa1db2f5d42fc578ab952e6740f90f4a9162180199248e98f89a460a3e9f7c/download"))()
